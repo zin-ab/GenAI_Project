@@ -596,3 +596,28 @@ background: linear-gradient(90deg, #C30000 0%, #1837FF 100%);
 margin-top: 100px;
 position: relative;
 }
+/* تنسيقات خاصة بالجوال */
+@media (max-width: 768px) {
+    .examples-grid {
+        display: flex;
+        flex-direction: column; /* يجعل البطاقات تترتب تحت بعضها بدلاً من بجانب بعضها */
+        align-items: center;
+        padding: 10px;
+    }
+
+    .info-card-large {
+        width: 95%; /* تأخذ البطاقة عرض الشاشة تقريباً */
+        height: auto; /* يترك الارتفاع يتحدد بناءً على المحتوى */
+        margin-bottom: 20px;
+    }
+
+    .card-media {
+        height: 250px; /* تقليل ارتفاع الفيديو والصور ليناسب شاشة الجوال */
+        object-fit: cover;
+    }
+
+    h2.section-title-gradient {
+        font-size: 1.5rem; /* تصغير حجم العنوان لكي لا ينكسر السطر بشكل مزعج */
+        text-align: center;
+    }
+}
