@@ -343,7 +343,7 @@ color: #94a3b8; /* لون مائل للرمادي/الأزرق الفاتح */
 .examples-grid {
 display: grid;
 grid-template-columns: 1fr 1fr;
-gap: 20px;
+gap: 40px;
 max-width: 1100px;
 margin: 0 auto;
 }
